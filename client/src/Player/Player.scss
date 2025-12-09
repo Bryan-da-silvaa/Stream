@@ -1,0 +1,124 @@
+.PlayerMain {
+    display: grid;
+    grid-template-columns: 65% 35%;
+    width: 100%;
+    height: 100%;
+    //border: 1px solid blue;
+    
+    .Player {
+        width: 90%;
+        height: 90%;
+        margin-left: 20px;
+        .controls {
+            color: white;
+            position: relative;
+            top: -13%;
+            z-index: 10;
+            #times {
+                position: relative;
+                left: 20px;
+                margin: auto;
+                -webkit-appearance: none;
+                overflow: hidden;
+                height: 4px;
+                width: 95%;
+                background-color: transparent;
+                cursor: pointer;
+                border-radius: 0; /* iOS */
+                &:hover {
+                    height: 5px;
+                }
+
+                &::-webkit-slider-runnable-track {
+                    box-shadow: -100vw 0 0 100vw rgba(190, 190, 190, 0.5);
+                }
+
+                &::-webkit-slider-thumb {
+                    -webkit-appearance: none;
+                    width: 0px; /* 1 */
+                    height: 0px;
+                    box-shadow: -100vw 0 0 100vw dodgerblue;
+                }
+                
+                &::-moz-range-track {
+                    height: 40px;
+                    background: #ddd;
+                }
+                
+                &::-moz-range-thumb {
+                    background: #fff;
+                    height: 40px;
+                    width: 20px;
+                    border: 3px solid #999;
+                    border-radius: 0 !important;
+                    box-shadow: -100vw 0 0 100vw dodgerblue;
+                    box-sizing: border-box;
+                }
+                
+                &::-ms-fill-lower { 
+                    background: dodgerblue;
+                }
+                
+                &::-ms-thumb { 
+                    background: #fff;
+                    border: 2px solid #999;
+                    height: 40px;
+                    width: 20px;
+                    box-sizing: border-box;
+                }
+                
+                &::-ms-ticks-after { 
+                    display: none; 
+                }
+                
+                &::-ms-ticks-before { 
+                    display: none; 
+                }
+                
+                &::-ms-track { 
+                    background: #ddd;
+                    color: transparent;
+                    height: 40px;
+                    border: none;
+                }
+                
+                &::-ms-tooltip { 
+                    display: none;
+                }
+            }
+
+            div {
+                padding-left: 10px;
+                display: flex;
+                button {
+                    border: none;
+                    background-color: transparent;
+                    svg {
+                        font-size: 250%;
+                        vertical-align: middle;
+                        color: white;
+                    }
+                }
+
+                .volume {
+                    transform: rotate(-90deg);
+                    display: none;
+                }
+                .test {
+                    justify-content: flex-start;
+                    align-items: center;
+                }
+                .test1 {
+                    justify-content: flex-end;
+                    align-items: center;
+                    padding-left: 630px;
+                }
+            }
+        }
+    }
+    .List {
+        width: 85%;
+        border: 1px solid #999;
+    }
+    
+}

@@ -1,0 +1,15 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "server video partage",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "author": "bryan da silva",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.17.3",
+    "socket.io": "^4.4.1"
+  }
+}
